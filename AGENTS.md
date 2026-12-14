@@ -26,6 +26,24 @@ Name new blog files with lowercase kebab-case, for example
 `data/blog/my-new-article.mdx`. Follow the front matter used by existing posts, including
 `title`, `date`, `tags`, `draft`, `summary`, and `images`.
 
+## Homepage Identity
+
+The homepage is server-rendered in `app/Main.tsx`; its original Moroccan house illustration is
+`components/home/MoroccanHouse.tsx`. Keep the seasonal paper/ink/scene tokens and responsive styles
+in `css/home.css`, scoped to `.seasonal-home`. The full-page canvas shares those tokens through
+`body:has(.seasonal-home)` so the header, footer, and gutters have no white surround; article pages
+must retain their own backgrounds. Keep the original homepage introduction wording and do not add
+“More about me” / “Say hello” CTAs. The house replaced the initial writer’s-window direction at the
+user’s request.
+
+`components/home/season.ts` shares the Northern Hemisphere local-month mapping and pre-paint
+bootstrap. `SeasonControl.tsx` is the small client boundary for the accessible selector, local
+preference, and visibility/reduced-motion handling. Preserve server-rendered article content and
+stable SVG dimensions when changing the scene.
+
+RSS feeds are intentionally disabled. Do not restore `feed.xml` generation or RSS alternate links;
+search, sitemap, tags, and article metadata remain supported.
+
 ## Development Commands
 
 - `npm install`: install dependencies.
@@ -42,7 +60,7 @@ with existing components.
 
 ## Checks and Contributions
 
-There is no automated test suite. 
+There is no automated test suite.
 Use short, clear commit messages such as `add kubernetes article` or `fix post image`. Pull
 requests should briefly explain the change and include screenshots when the UI changes.
 
