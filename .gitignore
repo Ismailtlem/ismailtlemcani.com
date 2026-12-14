@@ -36,6 +36,4 @@ yarn-error.log*
 # contentlayer
 .contentlayer
 
-
-public/feed.xml
 .vscode/*
