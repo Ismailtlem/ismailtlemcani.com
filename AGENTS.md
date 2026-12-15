@@ -32,7 +32,8 @@ The homepage is server-rendered in `app/Main.tsx`; its original Moroccan house i
 `components/home/MoroccanHouse.tsx`. Keep the seasonal paper/ink/scene tokens and responsive styles
 in `css/home.css`, scoped to `.seasonal-home`. The full-page canvas shares those tokens through
 `body:has(.seasonal-home)` so the header, footer, and gutters have no white surround; article pages
-must retain their own backgrounds. Keep the original homepage introduction wording and do not add
+must retain their own backgrounds. The homepage introduction presents the author as a software developer
+and AI engineer based in Paris, interested in practical AI integration. Do not add
 “More about me” / “Say hello” CTAs. The house replaced the initial writer’s-window direction at the
 user’s request.
 

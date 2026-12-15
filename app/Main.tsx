@@ -45,17 +45,15 @@ export default function Home() {
       <section className="home-intro" aria-labelledby="home-title">
         <div className="home-intro-copy">
           <h1 id="home-title">I'm {author?.name || siteMetadata.author}</h1>
-          <p className="home-lead">
-            a Software Developer, working with Web technologies. I'm living in Paris at the moment.
-          </p>
+          <p className="home-lead">a software developer and AI engineer based in Paris.</p>
           <p className="home-bio">
-            I help companies to provide value to their customers by using <code>JavaScript</code>{' '}
-            and <code>Python</code> tools. I also love writing about what I am learning at the
-            moment and working on exciting open source projects.
+            I'm particularly interested in bringing AI into applications in practical, useful ways.
+            I also enjoy sharing what I learn through writing and contributing to open source
+            projects.
           </p>
           <p className="home-contact">
-            Don't hesitate to reach out to me on any of my social media accounts that you'll find
-            down below or on my email <code>{author?.email || siteMetadata.email}</code>
+            Feel free to connect with me on the social accounts below or email me at{' '}
+            <code>{author?.email || siteMetadata.email}</code>.
           </p>
         </div>
         <div className="home-scene-column">
